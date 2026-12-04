@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<style>html{background:#070b14}body{background:#070b14}</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>War Cove Second Brain</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+<!-- Link Watch door: fonts use system stacks (no external asset calls leave the page) -->
 <style>
 :root{--bg:#070b14;--panel:#0d1524;--line:#22345a;--txt:#e8eefc;--mut:#93a5c9;--gold:#d8a93c;--grn:#3ddc74;--red:#ff5a5a}
 *{box-sizing:border-box}
@@ -43,7 +44,7 @@ footer .fl{font-family:"Barlow Condensed";letter-spacing:.14em}
   <div class="credit">War Cove Second Eye by Longshot Wolf</div>
   <div class="greet">Welcome to War Cove, your visual second brain</div>
   <div class="lock"><span>Locked · Dec 3, 2026</span></div>
-  <div class="stamp">Snapshot — Dec 3, 2026, 9:40 PM NYC</div>
+  <div class="stamp">Live door — pulled Dec 4, 2026, 1:37 AM NYC · the 6H prices + spreads keep reading live off the Bitunix tape after the click</div>
 </header>
 <nav class="doors">
   <a class="door" href="#day-brief"><div class="n">ROOM 1</div><div class="t">Day Brief</div></a>
@@ -60,91 +61,92 @@ footer .fl{font-family:"Barlow Condensed";letter-spacing:.14em}
 </nav>
 <section id="day-brief">
   <h2>Day Brief</h2>
-  <div class="readat">6H SPREAD WINDOWS — READ 9:07 PM NYC · CANDLE 00:00–06:00Z DEC 4, 2026</div>
+  <div class="readat" id="sb-feed-line">LIVE FEED — HELD · snapshot stands until the Bitunix tape answers</div>
+  <div class="readat">6H SPREAD WINDOWS — READ 12:43 AM NYC · CANDLE 00:00–06:00Z DEC 4, 2026</div>
   <table>
     <tr><th>COIN</th><th>LIVE PRICE</th><th>6H SPREAD</th><th>MOVE</th></tr>
-    <tr><td>LTC</td><td>$40.41</td><td>+12.25¢</td><td>a weak move up</td></tr>
-    <tr><td>BTC</td><td>$52,836.32</td><td>−$77.03</td><td>a weak move down</td></tr>
-    <tr><td>ETH</td><td>$1,608.97</td><td>−$2.59</td><td>a weak move down</td></tr>
-    <tr><td>SOL</td><td>$69.02</td><td>−$0.03</td><td>a weak move down</td></tr>
-    <tr><td>BCH</td><td>$207.70</td><td>−$0.07</td><td>a weak move down</td></tr>
-    <tr><td>BNB</td><td>$521.43</td><td>+$0.33</td><td>a weak move up</td></tr>
+    <tr><td>LTC</td><td>$39.58</td><td>−37.50¢</td><td>a cycle down</td></tr>
+    <tr><td>BTC</td><td>$51,692.00</td><td>−$706.22</td><td>a move down</td></tr>
+    <tr><td>ETH</td><td>$1,568.80</td><td>−$25.29</td><td>a move down</td></tr>
+    <tr><td>SOL</td><td>$67.14</td><td>−$1.06</td><td>a weak move down</td></tr>
+    <tr><td>BCH</td><td>$201.70</td><td>−$3.50</td><td>a weak move down</td></tr>
+    <tr><td>BNB</td><td>$506.96</td><td>−$7.54</td><td>a good move down</td></tr>
   </table>
-  <div class="readat" style="margin-top:14px">3-MINUTE SURVEY — READ 8:59 PM NYC</div>
+  <div class="readat" style="margin-top:14px">3-MINUTE SURVEY — READ 12:38 AM NYC</div>
   <table>
     <tr><th>COIN</th><th>LIVE PRICE</th><th>3M READ</th></tr>
-    <tr><td>LTC</td><td>$40.36</td><td>Green army pushing but showing signs of slowing</td></tr>
-    <tr><td>BTC</td><td>$52,741.77</td><td>Green army pushing</td></tr>
-    <tr><td>ETH</td><td>$1,606.44</td><td>Green army pushing but showing signs of slowing</td></tr>
-    <tr><td>SOL</td><td>$68.85</td><td>Red army pushing</td></tr>
-    <tr><td>BCH</td><td>$207.40</td><td>Green army pushing but showing signs of slowing</td></tr>
-    <tr><td>BNB</td><td>$520.42</td><td>Green army pushing but showing signs of slowing</td></tr>
+    <tr><td>LTC</td><td>$39.63</td><td>Red army pushing</td></tr>
+    <tr><td>BTC</td><td>$51,766.78</td><td>Red army pushing</td></tr>
+    <tr><td>ETH</td><td>$1,571.44</td><td>Red army pushing</td></tr>
+    <tr><td>SOL</td><td>$67.28</td><td>Red army pushing</td></tr>
+    <tr><td>BCH</td><td>$202.10</td><td>Red army pushing</td></tr>
+    <tr><td>BNB</td><td>$507.84</td><td>Red army pushing</td></tr>
   </table>
 </section>
 <section id="cluster">
   <h2>Cluster</h2>
-  <div class="readat">FOOTPRINT CLUSTER — LTC · READ 9:20 PM NYC</div>
-  <p>3M candle: no trade tape answered this pass — Bitunix publishes no public trades feed and the backup trade tape did not answer, so no cluster is shown rather than an invented one.</p>
-  <p><span class="held">1H READ — HELD</span></p>
+  <div class="readat">FOOTPRINT CLUSTER — LTC · READ 1:33 AM NYC · SOURCE: BINANCE FALLBACK TAPE · OPEN INTEREST (OKX): 479,506 LTC · $18,988,449.48</div>
+  <p>3M candle (06:30–06:33Z, forming): open $39.58 · high $39.66 · low $39.58 · close $39.60 — POC $39.50 · delta +506.265 · 101 trades · 9 whale prints (4 long · 5 short) — newest 06:31:23Z MEXC SHORT 100.359 at $39.63.</p>
+  <p>1H candle (06:00–07:00Z, forming): open $39.41 · high $39.77 · low $39.38 · close $39.60 — POC $39.50 · delta −133.781 · 1,116 trades · 72 whale prints (33 long · 39 short).</p>
 </section>
 <section id="liquidation">
   <h2>Liquidation</h2>
-  <div class="readat">READ 9:05 PM NYC · OKX AND GATE.IO PRINTS BELOW; BINANCE · BYBIT — NO PRINTS THIS READ; COINBASE · KRAKEN · BITSTAMP · KUCOIN · BITGET · MEXC · HTX · BINANCE US — NO PRINTS THIS READ</div>
+  <div class="readat">READ 12:41 AM NYC · OKX AND GATE.IO PRINTS BELOW; BINANCE · BYBIT — NO PRINTS THIS READ; COINBASE · KRAKEN · BITSTAMP · KUCOIN · BITGET · MEXC · HTX · BINANCE US — NO PRINTS THIS READ</div>
   <table>
     <tr><th>HOUSE</th><th>LATEST PRINTS (UTC)</th></tr>
-    <tr><td>OKX</td><td>00:40:27Z — BTC Long liquidated at $52,885.80 · ETH Long liquidated at $1,614.44 · 00:40:24Z — BTC Long liquidated at $52,901.50 · 00:40:21Z — BTC Long liquidated at $52,917.30 · 00:40:20Z — BTC Long liquidated at $52,922.00</td></tr>
-    <tr><td>Gate.io</td><td>00:43:22Z — BTC Short liquidated at $53,067.00 · 00:43:19Z — BTC Short liquidated at $53,033.80 · 00:42:29Z — ETH Short liquidated at $1,616.70 · 00:40:24Z — BTC Long liquidated at $52,914.90 · 00:39:16Z — BTC Long liquidated at $52,959.30 · 00:38:38Z — ETH Long liquidated at $1,615.93</td></tr>
+    <tr><td>OKX</td><td>05:38:17Z — BTC Short liquidated at $51,776.30 · 05:35:54Z — BTC Long liquidated at $51,475.10 · ETH Long liquidated at $1,564.85 · SOL Long liquidated at $66.98 · 05:35:51Z — ETH Long liquidated at $1,564.92</td></tr>
+    <tr><td>Gate.io</td><td>05:39:16Z — ETH Long liquidated at $1,567.61 · 05:39:15Z — ETH Long liquidated at $1,567.45 · 05:38:38Z — ETH Short liquidated at $1,571.08 · 05:37:54Z — BTC Short liquidated at $51,712.80 · 05:36:15Z — LTC Long liquidated at $39.52 · BTC Long liquidated at $51,485.00</td></tr>
     <tr><td>Binance</td><td>No prints this read</td></tr>
     <tr><td>Bybit</td><td>No prints this read</td></tr>
   </table>
 </section>
 <section id="whale-watch">
   <h2>Whale Watch</h2>
-  <div class="readat">WHOLE-MARKET WHALE WATCH — LTC · READ 9:20 PM NYC · 11 OF 12 HOUSES ANSWERING · BYBIT — NO ANSWER</div>
+  <div class="readat">WHOLE-MARKET WHALE WATCH — LTC · READ 1:33 AM NYC · 11 OF 12 HOUSES ANSWERING · BYBIT — NO ANSWER</div>
   <table>
     <tr><th>TIME (UTC)</th><th>HOUSE</th><th>SIDE</th><th>SIZE</th><th>PRICE</th></tr>
-    <tr><td>02:19:35Z</td><td>Bitget</td><td class="red">SHORT</td><td>332.4844</td><td>$39.96</td></tr>
-    <tr><td>02:19:35Z</td><td>Bitget</td><td class="red">SHORT</td><td>201.5909</td><td>$39.96</td></tr>
-    <tr><td>02:19:26Z</td><td>KuCoin</td><td class="grn">LONG</td><td>55.234</td><td>$40.04</td></tr>
-    <tr><td>02:19:17Z</td><td>KuCoin</td><td class="grn">LONG</td><td>55.227</td><td>$40.05</td></tr>
-    <tr><td>02:18:49Z</td><td>KuCoin</td><td class="grn">LONG</td><td>50.002</td><td>$40.09</td></tr>
-    <tr><td>02:18:37Z</td><td>MEXC</td><td class="red">SHORT</td><td>78.1481</td><td>$40.08</td></tr>
-    <tr><td>02:18:36Z</td><td>Binance</td><td class="red">SHORT</td><td>140.574</td><td>$40.07</td></tr>
-    <tr><td>02:18:36Z</td><td>Binance</td><td class="red">SHORT</td><td>52.545</td><td>$40.07</td></tr>
-    <tr><td>02:18:16Z</td><td>KuCoin</td><td class="grn">LONG</td><td>55.227</td><td>$40.05</td></tr>
-    <tr><td>02:17:32Z</td><td>Binance</td><td class="grn">LONG</td><td>55.423</td><td>$40.12</td></tr>
-    <tr><td>02:16:34Z</td><td>Coinbase</td><td class="red">SHORT</td><td>233.6173</td><td>$40.064</td></tr>
-    <tr><td>02:16:34Z</td><td>Coinbase</td><td class="red">SHORT</td><td>45.8723</td><td>$40.064</td></tr>
+    <tr><td>06:31:23Z</td><td>MEXC</td><td class="red">SHORT</td><td>100.359</td><td>$39.63</td></tr>
+    <tr><td>06:31:23Z</td><td>MEXC</td><td class="red">SHORT</td><td>73.389</td><td>$39.63</td></tr>
+    <tr><td>06:31:22Z</td><td>Binance</td><td class="grn">LONG</td><td>83.737</td><td>$39.60</td></tr>
+    <tr><td>06:31:22Z</td><td>Binance</td><td class="grn">LONG</td><td>110.542</td><td>$39.60</td></tr>
+    <tr><td>06:31:22Z</td><td>Binance</td><td class="grn">LONG</td><td>92.512</td><td>$39.60</td></tr>
+    <tr><td>06:31:22Z</td><td>Binance</td><td class="red">SHORT</td><td>109.21</td><td>$39.60</td></tr>
+    <tr><td>06:30:39Z</td><td>KuCoin</td><td class="red">SHORT</td><td>53.429</td><td>$39.63</td></tr>
+    <tr><td>06:30:14Z</td><td>MEXC</td><td class="red">SHORT</td><td>63.7269</td><td>$39.61</td></tr>
+    <tr><td>06:30:13Z</td><td>Binance</td><td class="grn">LONG</td><td>266.318</td><td>$39.60</td></tr>
+    <tr><td>06:29:35Z</td><td>KuCoin</td><td class="red">SHORT</td><td>55.84</td><td>$39.61</td></tr>
+    <tr><td>06:29:17Z</td><td>Kraken</td><td class="red">SHORT</td><td>52.2603</td><td>$39.47</td></tr>
+    <tr><td>06:28:51Z</td><td>MEXC</td><td class="red">SHORT</td><td>117.7997</td><td>$39.58</td></tr>
   </table>
 </section>
 <section id="field-radar">
   <h2>Field Radar</h2>
-  <div class="readat">FIELD RADAR UPDATE #1552 · READ 9:05 PM NYC · BOARD AS OF 9:05 PM NYC</div>
-  <p class="big"><span class="grn">GREEN holds the field</span> — bulls progress 63%</p>
+  <div class="readat">FIELD RADAR UPDATE #1560 · READ 12:45 AM NYC · BOARD AS OF 12:44 AM NYC</div>
+  <p class="big"><span class="red">RED holds the field</span> — bulls progress 32%</p>
   <table>
     <tr><th>COIN</th><th>LIVE PRICE</th><th>ARMY</th><th>MOMENTUM</th></tr>
-    <tr><td>LTC</td><td>$40.15</td><td>Green Army</td><td>Showing signs of slowing</td></tr>
-    <tr><td>BTC</td><td>$52,415.44</td><td>Red Army</td><td>Pushing strong</td></tr>
-    <tr><td>ETH</td><td>$1,599.77</td><td>Green Army</td><td>Pushing strong</td></tr>
+    <tr><td>LTC</td><td>$39.67</td><td>Red Army</td><td>Pushing strong</td></tr>
+    <tr><td>BTC</td><td>$51,942.52</td><td>Red Army</td><td>Pushing strong</td></tr>
+    <tr><td>ETH</td><td>$1,571.24</td><td>Green Army</td><td>Showing signs of slowing</td></tr>
   </table>
   <p><span class="held">6H SPREADS — HELD</span></p>
 </section>
 <section id="temp-levels">
   <h2>Temp Levels</h2>
-  <div class="readat">TERRA · VEGA TEMP WATCH — READ 8:57 PM NYC · ALL LEVELS CLEAR — NO HITS THIS READ</div>
+  <div class="readat">TERRA · VEGA TEMP WATCH — READ 12:43 AM NYC · BOTTOM HITS THIS READ: ETH DAY $1,564.90 · SOL DAY $67.07 · BCH DAY $201.41 (BELL 12:43 AM NYC) · BCH 6H/4H $201.37 — ALL OTHER LEVELS CLEAR</div>
   <table>
     <tr><th>COIN</th><th>LIVE</th><th>TEMP BOTTOMS — MONTH · WEEK · DAY · 6H · 4H</th><th>TEMP TOPS — MONTH · WEEK · DAY · 6H · 4H</th></tr>
-    <tr><td>LTC</td><td>$40.37</td><td>$38.29 · $38.29 · $39.99 · $39.99 · $39.99</td><td>$53.19 · $44.58 · $41.70 · $40.59 · $40.59</td></tr>
-    <tr><td>BTC</td><td>$52,790.00</td><td>$50,819.30 · $50,819.30 · $52,297.60 · $52,297.60 · $52,297.60</td><td>$73,186.85 · $64,371.13 · $57,605.74 · $53,801.12 · $53,608.70</td></tr>
-    <tr><td>ETH</td><td>$1,607.89</td><td>$1,478.66 · $1,478.66 · $1,595.15 · $1,593.49 · $1,593.31</td><td>$2,181.68 · $1,820.64 · $1,633.01 · $1,627.20 · $1,627.20</td></tr>
-    <tr><td>SOL</td><td>$68.98</td><td>$62.29 · $62.29 · $68.51 · $67.74 · $67.61</td><td>$92.52 · $75.48 · $70.08 · $69.87 · $69.87</td></tr>
-    <tr><td>BCH</td><td>$207.58</td><td>$190.85 · $190.85 · $205.63 · $204.64 · $204.38</td><td>$261.79 · $218.52 · $210.03 · $209.67 · $209.67</td></tr>
-    <tr><td>BNB</td><td>$521.46</td><td>$500.24 · $500.24 · $517.48 · $517.48 · $517.48</td><td>$666.36 · $588.90 · $548.50 · $527.04 · $527.04</td></tr>
+    <tr><td>LTC</td><td>$39.55</td><td>$38.29 · $38.29 · $39.48 · $39.48 · $39.48</td><td>$53.19 · $44.58 · $41.70 · $40.59 · $40.07</td></tr>
+    <tr><td>BTC</td><td>$51,671.60</td><td>$50,819.30 · $50,819.30 · $51,375.90 · $51,375.90 · $51,375.90</td><td>$73,186.85 · $64,371.13 · $57,605.74 · $53,801.12 · $52,869.99</td></tr>
+    <tr><td>ETH</td><td>$1,565.30</td><td>$1,478.66 · $1,478.66 · $1,564.90 · $1,564.63 · $1,564.63</td><td>$2,181.68 · $1,820.64 · $1,633.01 · $1,627.20 · $1,598.47</td></tr>
+    <tr><td>SOL</td><td>$67.11</td><td>$62.29 · $62.29 · $67.07 · $66.99 · $66.99</td><td>$92.52 · $75.48 · $70.08 · $69.87 · $68.21</td></tr>
+    <tr><td>BCH</td><td>$201.41</td><td>$190.85 · $190.85 · $201.41 · $201.37 · $201.37</td><td>$261.79 · $218.52 · $210.03 · $209.67 · $205.02</td></tr>
+    <tr><td>BNB</td><td>$507.46</td><td>$500.24 · $500.24 · $505.44 · $505.44 · $505.44</td><td>$666.36 · $588.90 · $548.50 · $527.04 · $517.92</td></tr>
   </table>
 </section>
 <section id="bot-team">
   <h2>Bot Team</h2>
-  <div class="readat">COMPANY FLOOR — READ 9:07 PM NYC · 12 OF 29 ON POST · 1,378 FOUR POINTS HITS LOGGED · 17 PLAYERS ON THE GAME BOOKS</div>
+  <div class="readat">COMPANY FLOOR — READ 12:42 AM NYC · 12 OF 29 ON POST · 1,383 FOUR POINTS HITS LOGGED · 17 PLAYERS ON THE GAME BOOKS</div>
   <table>
     <tr><th>NAME</th><th>ROLE</th><th>STATUS</th></tr>
     <tr><td>The Enity</td><td>CEO — runs the company</td><td>working</td></tr>
@@ -156,14 +158,14 @@ footer .fl{font-family:"Barlow Condensed";letter-spacing:.14em}
     <tr><td>Temp Bottom Watcher</td><td>Watches price against the temp bottoms</td><td>scheduled</td></tr>
     <tr><td>Temp Top Watcher</td><td>Watches price against the temp tops</td><td>scheduled</td></tr>
     <tr><td>Research Manager</td><td>Does the house's research</td><td>scheduled</td></tr>
-    <tr><td>Paper Game Bot</td><td>Runs the War Cove paper game — 17 players · 7 positions riding</td><td>working</td></tr>
+    <tr><td>Paper Game Bot</td><td>Runs the War Cove paper game — 17 players · 6 positions riding</td><td>working</td></tr>
     <tr><td>Board Relay</td><td>Carries the game board to the live pages</td><td>working</td></tr>
     <tr><td>State Lane</td><td>Live game state to the pages</td><td>working</td></tr>
     <tr><td>Presence Counter</td><td>Counts who's watching the game</td><td>working</td></tr>
     <tr><td>Candle Guard</td><td>One-shot check on the game's candles</td><td>scheduled</td></tr>
     <tr><td>Game Watchdog</td><td>Feed freshness check + auto-recovery for the game</td><td>scheduled</td></tr>
     <tr><td>KickBot</td><td>Moderator bot in the LongShotWolf Kick chat</td><td>connected</td></tr>
-    <tr><td>Kick Chat Feed</td><td>Listens to the Kick chat — 275 followers · stream live, 6 watching</td><td>working</td></tr>
+    <tr><td>Kick Chat Feed</td><td>Listens to the Kick chat — 275 followers · stream live, 5 watching</td><td>working</td></tr>
     <tr><td>War Cove Intel</td><td>Telegram command bot — @WarCoveIntelBot</td><td>working</td></tr>
     <tr><td>Market Open Announcer</td><td>Posts the stock market OPEN call to Kick chat</td><td>scheduled</td></tr>
     <tr><td>Market Close Announcer</td><td>Posts the stock market CLOSE call to Kick chat</td><td>scheduled</td></tr>
@@ -179,11 +181,11 @@ footer .fl{font-family:"Barlow Condensed";letter-spacing:.14em}
   </table>
   <div class="readat" style="margin-top:14px">FLOOR ACTIVITY — LATEST</div>
   <ul>
-    <li>9:07 PM NYC — Game books updated — 17 players · 7 riding</li>
-    <li>9:06 PM NYC — Bot Guardian check — fleet on post</li>
-    <li>9:06 PM NYC — Kick stream LIVE — 6 watching</li>
-    <li>9:05 PM NYC — Field Radar board updated (certified) — GREEN holds the field, bulls 63%</li>
-    <li>Dec 3, 2026 — Four Points hit — ETH — ENTRIES AND EXITS at $1,619.44</li>
+    <li>12:41 AM NYC — Kick stream LIVE — 5 watching</li>
+    <li>12:41 AM NYC — Bot Guardian check — fleet on post</li>
+    <li>12:40 AM NYC — Field Radar board updated (certified) — RED holds the field, bulls 48%</li>
+    <li>Dec 3, 2026 — Four Points hit — ETH — ENTRIES AND EXITS at $1,593.49</li>
+    <li>Dec 3, 2026 — Game books updated — 17 players · 6 riding</li>
   </ul>
 </section>
 <section id="dna-scroll">
@@ -206,22 +208,22 @@ footer .fl{font-family:"Barlow Condensed";letter-spacing:.14em}
 </section>
 <section id="paper-game">
   <h2>Paper Game</h2>
-  <div class="readat">READ 9:07 PM NYC · 17 PLAYERS · 7 POSITIONS RIDING</div>
+  <div class="readat">READ 11:13 PM NYC · 17 PLAYERS · 6 POSITIONS RIDING</div>
   <table>
     <tr><th>#</th><th>PLAYER</th><th>BALANCE (SATS)</th><th>P&amp;L</th><th>W / L</th></tr>
-    <tr><td>1</td><td>Maren · WCF</td><td>113,932</td><td>+13,932</td><td>74 / 62</td></tr>
-    <tr><td>2</td><td>Sheity · WCF</td><td>108,643</td><td>+8,643</td><td>65 / 51</td></tr>
-    <tr><td>3</td><td>HenryWiko</td><td>107,574</td><td>+7,574</td><td>2 / 0</td></tr>
-    <tr><td>4</td><td>Casha · WCF</td><td>106,546</td><td>+6,546</td><td>25 / 19</td></tr>
+    <tr><td>1</td><td>Maren · WCF</td><td>113,800</td><td>+13,800</td><td>75 / 63</td></tr>
+    <tr><td>2</td><td>HenryWiko</td><td>107,574</td><td>+7,574</td><td>2 / 0</td></tr>
+    <tr><td>3</td><td>Sheity · WCF</td><td>107,320</td><td>+7,320</td><td>65 / 53</td></tr>
+    <tr><td>4</td><td>Casha · WCF</td><td>105,981</td><td>+5,981</td><td>25 / 20</td></tr>
     <tr><td>5</td><td>Mayseeka</td><td>103,676</td><td>+3,676</td><td>1 / 0</td></tr>
-    <tr><td>6</td><td>Sanna · WCF</td><td>102,449</td><td>+2,449</td><td>16 / 14</td></tr>
+    <tr><td>6</td><td>Sanna · WCF</td><td>102,161</td><td>+2,161</td><td>17 / 15</td></tr>
     <tr><td>7</td><td>AstraTrainee</td><td>100,000</td><td>0</td><td>0 / 0</td></tr>
     <tr><td>8</td><td>The Enity</td><td>100,000</td><td>0</td><td>0 / 0</td></tr>
     <tr><td>9</td><td>Bina · WCF</td><td>99,726</td><td>−274</td><td>23 / 20</td></tr>
     <tr><td>10</td><td>rain_p</td><td>92,510</td><td>−7,490</td><td>2 / 1</td></tr>
     <tr><td>11</td><td>CryptoWarLord369</td><td>91,444</td><td>−8,556</td><td>2 / 1</td></tr>
     <tr><td>12</td><td>BMGKATO</td><td>90,000</td><td>−10,000</td><td>0 / 1</td></tr>
-    <tr><td>13</td><td>Elia · WCF</td><td>87,363</td><td>−12,637</td><td>31 / 21</td></tr>
+    <tr><td>13</td><td>Elia · WCF</td><td>87,922</td><td>−12,078</td><td>32 / 21</td></tr>
     <tr><td>14</td><td>Bria · WCF</td><td>84,780</td><td>−15,220</td><td>25 / 27</td></tr>
     <tr><td>15</td><td>Goinglongtrader</td><td>72,673</td><td>−27,327</td><td>7 / 5</td></tr>
     <tr><td>16</td><td>LongShotWolf</td><td>64,336</td><td>−131,716</td><td>23 / 20</td></tr>
@@ -236,25 +238,24 @@ footer .fl{font-family:"Barlow Condensed";letter-spacing:.14em}
     <tr><td>Casha · WCF</td><td>LTC</td><td class="grn">LONG</td><td>$39.95</td><td>25x</td><td>$38.3520</td></tr>
     <tr><td>Bina · WCF</td><td>LTC</td><td class="grn">LONG</td><td>$39.95</td><td>25x</td><td>$38.3520</td></tr>
     <tr><td>LongShotWolf</td><td>LTC</td><td class="grn">LONG</td><td>$39.97</td><td>25x</td><td>$38.3712</td></tr>
-    <tr><td>Sheity · WCF</td><td>BTC</td><td class="grn">LONG</td><td>$52,553.20</td><td>25x</td><td>$50,451.072</td></tr>
   </table>
 </section>
 <section id="order-book">
   <h2>Order Book Reading Office</h2>
-  <div class="readat">POOLED LITECOIN BOOK — READ 9:07 PM NYC · MID $40.37</div>
-  <p class="big">Pooled bids <span class="grn">$3,743,281.93</span> · Pooled asks <span class="red">$2,569,537.08</span></p>
+  <div class="readat">POOLED LITECOIN BOOK — READ 12:43 AM NYC · MID $39.58</div>
+  <p class="big">Pooled bids <span class="grn">$3,813,485.39</span> · Pooled asks <span class="red">$2,506,066.48</span></p>
   <table>
     <tr><th>HOUSE</th><th>BEST BID</th><th>BEST ASK</th><th>BID $</th><th>ASK $</th></tr>
-    <tr><td>Binance US</td><td>$40.40</td><td>$40.42</td><td>$34,519.58</td><td>$34,034.48</td></tr>
-    <tr><td>Coinbase</td><td>$40.328</td><td>$40.346</td><td>$522,087.98</td><td>$231,743.80</td></tr>
-    <tr><td>Kraken</td><td>$40.32</td><td>$40.33</td><td>$915,289.06</td><td>$809,216.58</td></tr>
+    <tr><td>Binance US</td><td>$39.61</td><td>$39.63</td><td>$45,251.49</td><td>$28,215.84</td></tr>
+    <tr><td>Coinbase</td><td>$39.541</td><td>$39.552</td><td>$556,067.79</td><td>$235,603.38</td></tr>
+    <tr><td>Kraken</td><td>$39.52</td><td>$39.54</td><td>$883,010.28</td><td>$781,795.51</td></tr>
     <tr><td>Bybit</td><td colspan="4">NO ANSWER</td></tr>
-    <tr><td>OKX</td><td>$40.41</td><td>$40.42</td><td>$326,660.14</td><td>$166,810.32</td></tr>
-    <tr><td>Bitstamp</td><td>$40.329</td><td>$40.343</td><td>$210,837.89</td><td>$141,136.44</td></tr>
-    <tr><td>Gate.io</td><td>$40.41</td><td>$40.43</td><td>$185,470.53</td><td>$181,203.65</td></tr>
-    <tr><td>MEXC</td><td>$40.40</td><td>$40.41</td><td>$562,174.73</td><td>$552,938.17</td></tr>
-    <tr><td>Bitget</td><td>$40.38</td><td>$40.40</td><td>$716,984.96</td><td>$417,030.04</td></tr>
-    <tr><td>HTX</td><td>$40.36</td><td>$40.45</td><td>$269,257.05</td><td>$35,423.61</td></tr>
+    <tr><td>OKX</td><td>$39.60</td><td>$39.61</td><td>$321,636.98</td><td>$184,739.58</td></tr>
+    <tr><td>Bitstamp</td><td>$39.523</td><td>$39.536</td><td>$225,999.64</td><td>$109,067.73</td></tr>
+    <tr><td>Gate.io</td><td>$39.61</td><td>$39.62</td><td>$151,301.35</td><td>$145,865.10</td></tr>
+    <tr><td>MEXC</td><td>$39.61</td><td>$39.62</td><td>$602,022.62</td><td>$554,959.55</td></tr>
+    <tr><td>Bitget</td><td>$39.59</td><td>$39.60</td><td>$699,865.87</td><td>$437,142.17</td></tr>
+    <tr><td>HTX</td><td>$39.62</td><td>$39.65</td><td>$328,329.37</td><td>$28,677.62</td></tr>
   </table>
 </section>
 <footer>
@@ -263,5 +264,168 @@ footer .fl{font-family:"Barlow Condensed";letter-spacing:.14em}
 </footer>
 </div>
 <!-- WC-LINK-COUNTER key=second-brain fp=wcfp-9e6dbeb37f -->
+
+<script>
+/* WAR COVE SECOND BRAIN — LINK WATCH DOOR FEED LAYER (Bitunix).
+   Master recipe: ~/workspace/day-brief-hosting/DISCORD-RECIPE.md §6B/§6D.
+   Inside a Discord Activity the page sits in Discord's proxied frame
+   (hostname ends in discordsays.com) and cannot fetch outside APIs
+   directly. The PROVEN door is the BARE portal prefix /bx, mapped in
+   the Developer Portal to fapi.bitunix.com (targets take no scheme).
+   The older /feed -> data-api.binance.vision mapping is the DEAD path:
+   Binance's edge refused (403) calls arriving through Discord's proxy,
+   while Bitunix answered 200 with real tape (probed Nov 17, 2026;
+   Day Brief room door rebuilt on /bx Nov 25, 2026, closed by his eyes).
+   The proxy-prefix form is never used — it addresses the app's own
+   pages, not a prefix mapping.
+   Outside Discord this copy drinks Bitunix direct.
+   Scope of this layer: ONLY the Day Brief room's 6H live-price / spread
+   reads that the snapshot already carries, for the six coins it lists.
+   Bitunix sends CLOSED candles only, so the forming 6H candle is
+   rebuilt the house way (closed 1h sub-candles inside the frame's own
+   boundary, closed out by the live price) and the spread is the house
+   read: live price minus the forming Heikin-Ashi candle's HA close.
+   Pulls run ONE AT A TIME, sequentially, per house DNA law — never a
+   parallel burst. Every other room stands on the snapshot below; no
+   read is invented for a lane this door cannot feed. */
+(function () {
+  var IN_DISCORD = /(^|\.)discordsays\.com$/.test(location.hostname);
+  var BX_BASE = IN_DISCORD ? '/bx' : 'https://fapi.bitunix.com';
+  var COINS = ['LTC', 'BTC', 'ETH', 'SOL', 'BCH', 'BNB'];
+  var busy = false;
+
+  function fetchJSON(url, timeoutMs) {
+    return new Promise(function (resolve, reject) {
+      var ctl = ('AbortController' in window) ? new AbortController() : null;
+      var t = setTimeout(function () { if (ctl) ctl.abort(); reject(new Error('timeout')); }, timeoutMs || 9000);
+      fetch(url, ctl ? { signal: ctl.signal } : {}).then(function (r) {
+        if (!r.ok) throw new Error('http-' + r.status);
+        return r.json();
+      }).then(function (j) { clearTimeout(t); resolve(j); }, function (e) { clearTimeout(t); reject(e); });
+    });
+  }
+  function bxTickers() {
+    return fetchJSON(BX_BASE + '/api/v1/futures/market/tickers', 9000).then(function (j) {
+      if (!j || j.code !== 0 || !Array.isArray(j.data)) throw new Error('bx-shape');
+      var map = {};
+      j.data.forEach(function (row) { var v = parseFloat(row.lastPrice); if (isFinite(v)) map[row.symbol] = v; });
+      return map;
+    });
+  }
+  function bxKlineRaw(sym, interval, limit) {
+    return fetchJSON(BX_BASE + '/api/v1/futures/market/kline?symbol=' + sym + '&interval=' + interval + '&limit=' + limit, 9000).then(function (j) {
+      if (!j || j.code !== 0 || !Array.isArray(j.data)) throw new Error('bx-shape');
+      return j.data.map(function (k) {
+        return { time: +k.time, open: parseFloat(k.open), high: parseFloat(k.high), low: parseFloat(k.low), close: parseFloat(k.close) };
+      }).filter(function (c) { return isFinite(c.open) && isFinite(c.close) && isFinite(c.time); })
+        .sort(function (a, b) { return a.time - b.time; });
+    });
+  }
+  function haSeries(raw) {
+    var out = [], po = null, pc = null;
+    raw.forEach(function (c) {
+      var hc = (c.open + c.high + c.low + c.close) / 4;
+      var ho = (po === null) ? (c.open + c.close) / 2 : (po + pc) / 2;
+      out.push({ time: c.time, open: ho, close: hc });
+      po = ho; pc = hc;
+    });
+    return out;
+  }
+  /* One coin, start to finish, before the next coin is touched. */
+  function readCoin(coin, prices) {
+    var sym = coin + 'USDT';
+    var live = prices[sym];
+    if (!isFinite(live)) return Promise.resolve(null);
+    return bxKlineRaw(sym, '6h', 60).then(function (native) {
+      var boundary = Math.floor(Date.now() / 21600000) * 21600000;
+      var closed = native.filter(function (c) { return c.time < boundary; });
+      if (closed.length < 3) throw new Error('bx-empty');
+      return bxKlineRaw(sym, '1h', 14).then(function (subs) {
+        var inWin = subs.filter(function (c) { return c.time >= boundary && c.time < boundary + 21600000; });
+        var prev = closed[closed.length - 1];
+        var forming;
+        if (inWin.length) {
+          var hi = -Infinity, lo = Infinity;
+          inWin.forEach(function (c) { if (c.high > hi) hi = c.high; if (c.low < lo) lo = c.low; });
+          forming = { time: boundary, open: inWin[0].open, high: Math.max(hi, live), low: Math.min(lo, live), close: live };
+        } else {
+          forming = { time: boundary, open: prev.close, high: Math.max(prev.close, live), low: Math.min(prev.close, live), close: live };
+        }
+        var ha = haSeries(closed.concat([forming]));
+        var fha = ha[ha.length - 1];
+        return { coin: coin, live: live, spread: live - fha.close };
+      });
+    }).catch(function () { return null; });
+  }
+  function fmtPrice(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function fmtSpread(coin, s) {
+    var sign = s < 0 ? '\u2212' : '+';
+    var a = Math.abs(s);
+    if (coin === 'LTC' && a < 1) return sign + (a * 100).toFixed(2) + '\u00a2';
+    return sign + '$' + a.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  /* Band words only where the Warlord's full scale stands on the record:
+     LTC and BTC and ETH. SOL / BCH / BNB carry single anchor rungs only,
+     so their band lane is marked HELD rather than invented. */
+  function bandWord(coin, s) {
+    var a = Math.abs(s), dir = s > 0 ? ' up' : (s < 0 ? ' down' : '');
+    if (coin === 'LTC') return (a < 0.30 ? 'a weak move' : (a < 1 ? 'a cycle' : 'the big move')) + dir;
+    if (coin === 'BTC') return (a < 300 ? 'quiet' : (a < 500 ? 'a nice cycle' : (a < 800 ? 'a move' : (a < 1000 ? 'a better move' : 'big big move')))) + dir;
+    if (coin === 'ETH') return (a < 9 ? 'quiet' : (a < 15 ? 'a cycle' : (a < 30 ? 'a move' : 'a big move'))) + dir;
+    return 'band HELD';
+  }
+  function paint(results) {
+    var sec = document.getElementById('day-brief');
+    if (!sec) return 0;
+    var table = sec.querySelector('table');
+    if (!table) return 0;
+    var rows = table.querySelectorAll('tr');
+    var painted = 0;
+    results.forEach(function (r) {
+      if (!r) return;
+      for (var i = 1; i < rows.length; i++) {
+        var cells = rows[i].querySelectorAll('td');
+        if (cells.length >= 4 && cells[0].textContent.trim() === r.coin) {
+          cells[1].textContent = fmtPrice(r.live);
+          cells[2].textContent = fmtSpread(r.coin, r.spread);
+          cells[3].textContent = bandWord(r.coin, r.spread);
+          painted++;
+          break;
+        }
+      }
+    });
+    return painted;
+  }
+  function pass() {
+    if (busy) return;
+    busy = true;
+    var line = document.getElementById('sb-feed-line');
+    bxTickers().then(function (prices) {
+      var chain = Promise.resolve([]);
+      COINS.forEach(function (coin) {
+        chain = chain.then(function (acc) {
+          return readCoin(coin, prices).then(function (r) { acc.push(r); return acc; });
+        });
+      });
+      return chain;
+    }).then(function (results) {
+      var painted = paint(results);
+      if (line) {
+        if (painted) {
+          var now = new Date();
+          line.textContent = 'LIVE FEED — BITUNIX TAPE' + (IN_DISCORD ? ' (through the /bx door)' : ' (direct)') +
+            ' · 6H prices + spreads read ' + now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' NYC · door rows below updated in place';
+        } else {
+          line.textContent = 'LIVE FEED — HELD · the Bitunix tape did not answer this pass; the pulled reads stand';
+        }
+      }
+    }).catch(function () {
+      if (line) line.textContent = 'LIVE FEED — HELD · the Bitunix tape did not answer this pass; the snapshot stands';
+    }).then(function () { busy = false; });
+  }
+  pass();
+  setInterval(pass, 60000);
+})();
+</script>
 </body>
 </html>
